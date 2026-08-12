@@ -10,7 +10,6 @@ pretendo trabalhar com DBs, IA e análise de dados.
 - c e python;
 - programação web (HTML, CSS e JS);
 - estatística;
-- jogos indie (não sei se era pra isso estar aqui).
 
 ### Projetos
 

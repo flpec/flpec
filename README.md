@@ -1,9 +1,10 @@
-## vale pontuar que
-
 ### Luiz Felipe Coelho
+
 > téc. em Informática pelo IFMG, graduando em Ciência da Computação pela UFMG
 
-pretendo trabalhar com DBs, IA e análise de dados.
+<p align="center">
+  <img src="https://mcvuk.com/wp-content/uploads/transport_stag_example.gif" alt="hk goat" width="600">
+</p>
 
 ### Afinidades
 

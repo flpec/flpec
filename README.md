@@ -6,7 +6,9 @@ Luiz Felipe Coelho, CS undergraduate at UFMG.
   <img src="./image.jpeg" alt="Banner" width="100%" />
 </p>
 
-### Tools
+### Tools and technologies
+
+My current tech stack:
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-1E3A8A?style=for-the-badge&logo=python&logoColor=white"/>
@@ -18,7 +20,7 @@ Luiz Felipe Coelho, CS undergraduate at UFMG.
   <img src="https://img.shields.io/badge/PHP-1E295B?style=for-the-badge&logo=php&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-60A5FA?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-1E40AF?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-0A192F?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-0F1D3A?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%2B%2B-172554?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-0284C7?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-0369A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -36,14 +38,10 @@ High school scientific initiation web platform developed at IFMG Campus Ribeirã
 
 ### Contact me
 
+Find me here:
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/luizfelipedscoelho">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white"/>
-  </a>
-  <a href="mailto:tecfelipecoelho@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://orcid.org/0009-0003-9042-8229">
-    <img src="https://img.shields.io/badge/ORCID-0369A1?style=for-the-badge&logo=orcid&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/luizfelipedscoelho"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white"/></a>
+  <a href="mailto:tecfelipecoelho@gmail.com"><img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://orcid.org/0009-0003-9042-8229"><img src="https://img.shields.io/badge/ORCID-0369A1?style=for-the-badge&logo=orcid&logoColor=white"/></a>
 </p>

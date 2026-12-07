@@ -3,7 +3,7 @@
 Luiz Felipe Coelho, CS undergraduate at UFMG.
 
 <p align="center">
-  <img src="./banner.jpeg" alt="Banner" width="100%" />
+  <img src="./image.jpeg" alt="Banner" width="100%" />
 </p>
 
 ### Tools

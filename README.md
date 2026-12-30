@@ -30,7 +30,7 @@ My current tech stack:
 
 ### Featured Project: "Falo ou Não?"
 
-High school scientific initiation web platform developed at IFMG Campus Ribeirão das Neves to present local public health data, interactive charts, and educational resources on teenage pregnancy prevention. Awarded at **Planeta IFMG** and **FEBRAT (2025)**.
+High school scientific initiation web platform developed at IFMG Campus Ribeirão das Neves to present local public health data, interactive charts and educational resources on teenage pregnancy prevention. Awarded at **Planeta IFMG** and **FEBRAT (2025)**.
 
 <a href="https://faloounao.netlify.app/">
   <img src="https://img.shields.io/badge/Visit%20Website-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white"/>
